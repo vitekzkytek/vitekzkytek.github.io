@@ -12,6 +12,7 @@ disableKinds = ["taxonomy", "term"]
   env = "production"
   description = "Economist and data scientist working on public policy."
   defaultTheme = "auto"
+  DateFormat = "2006"
   disableThemeToggle = false
   ShowReadingTime = false
   ShowShareButtons = false
