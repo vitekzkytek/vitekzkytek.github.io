@@ -5,7 +5,7 @@ weight: 20
 summary: "What is wrong with the Czech civil service, measured: who joins, who leaves, how they are paid, and what it would take to fix it."
 ---
 
-What is wrong with the Czech civil service, measured: who joins, who leaves, how they are paid, and what it would take to fix it.
+A first-of-its-kind analysis identifying problems in the Czech civil service, measured: who joins, who leaves, how they are paid, and what it would take to fix it.
 
 ### What we worked with
 
