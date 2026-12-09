@@ -6,18 +6,23 @@ hideMeta: true
 
 <img src="/images/vitek.jpg" alt="Vít Macháček" style="width:160px;border-radius:50%;float:right;margin:0 0 1rem 1.5rem;">
 
-I'm an economist and data scientist working on public policy. I design the research, do the analysis, and take the findings to whoever has to make the decision.
+I'm an economist and data scientist working on public policy.
 
-Since 2022 I've been at the **Government Analytical Unit** (VAÚ) at the Office of the Government of Czechia — one of its founding members; it's now a team of 15+ social scientists. The work spans microdata analysis, survey design, causal inference, modelling and, increasingly, LLM-based pipelines.
+Since 2022 I've been at the **Government Analytical Unit** (VAÚ) at the Office of the Government of Czechia. It's been a ride to bring evidence-based into the government..
 
 <div style="clear:both"></div>
 
-### Before
+### Previous assignments
 
-- **2024–25** — Visiting researcher, European Commission Joint Research Centre, Ispra. A RAG pipeline for extracting structured insights from local climate action plans.
 - **2019–22** — Senior data analyst, Golemio, Prague's city data platform. Data layer for the city's public transport journey planner, smart waste analytics, a lot of SQL.
 - **2015–19** — Researcher, think-tank IDEA at CERGE-EI. Science policy, bibliometrics, interactive reports.
 - **2011–16** — Česká spořitelna. Treasury, research, EU office.
+
+### Research visit
+- **2024–25** — Visiting researcher, European Commission Joint Research Centre, Ispra, Italy. A RAG pipeline for extracting structured insights from local climate action plans.
+- **2020** — Visiting researcher, Centre for Science and Technology Studies (CWTS) at Leiden University, Netherlands; Working on dissertation; Basis for and inbreeding paper
+- **2015** — Visiting researcher, Science Policy Research Unit (SPRU), University of Sussex, Brighton, United Kingdom
+
 
 ### Education
 
