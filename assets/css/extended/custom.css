@@ -1,0 +1,5 @@
+/* Match inner pages to the calmer homepage typography */
+.post-content { font-size: 16px; line-height: 1.65; }
+.post-content h2 { font-size: 22px; }
+.post-content h3 { font-size: 19px; }
+.post-title { font-size: 32px; }
