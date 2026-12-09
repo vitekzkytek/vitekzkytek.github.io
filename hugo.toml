@@ -56,10 +56,6 @@ Below are a few projects I can actually show.
     url = "/projects/"
     weight = 10
   [[menu.main]]
-    name = "Publications"
-    url = "/publications/"
-    weight = 20
-  [[menu.main]]
     name = "About"
     url = "/about/"
     weight = 30
