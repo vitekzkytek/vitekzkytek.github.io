@@ -2,7 +2,7 @@
 title: "Civil Service 2.0"
 date: 2025-12-01
 weight: 20
-summary: "What is wrong with the Czech civil service, measured: who joins, who leaves, how they are paid, and what it would take to fix it."
+summary: "What is wrong with the Czech civil service, measured: who joins, who leaves, how they are paid, and what it would take to fix it. Winner of Úřednický čin roku 2025."
 ---
 
 A first-of-its-kind analysis identifying problems in the Czech civil service, measured: who joins, who leaves, how they are paid, and what it would take to fix it.
