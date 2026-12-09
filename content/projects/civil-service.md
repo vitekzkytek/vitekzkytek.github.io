@@ -5,6 +5,8 @@ weight: 20
 summary: "What is wrong with the Czech civil service, measured: who joins, who leaves, how they are paid, and what it would take to fix it."
 ---
 
+What is wrong with the Czech civil service, measured: who joins, who leaves, how they are paid, and what it would take to fix it.
+
 ### What we worked with
 
 - microdata from the public-sector salary system and the civil service registry, linked with institutional and fiscal data
@@ -28,12 +30,9 @@ The second half of the study sets out what a "Civil Service 2.0" should look lik
 - flexibility to move people where they are needed
 - running the service on data
 
-The study won **Úřednický čin roku 2025** in the *Analytical work* category.
+The study won [**Úřednický čin roku 2025**](https://www.cinroku.cz/oceneni-2025) in the *Analytical work* category.
 
 ### Links (in Czech)
 
-- [Státní služba 2.0](https://vlada.gov.cz/cz/statni_sluzba/aktuality/statni-sluzba-2-0-225598/) on the Office of the Government website
 - [Státní služba 2.0: souhrnná zpráva](https://vlada.gov.cz/assets/Statni_sluzba/Aktuality/Statni-sluzba-2-0_Souhrnna-zprava_1.pdf) (PDF), the study
-- [Akční plán pro rozvoj lidských zdrojů](https://vlada.gov.cz/assets/Statni_sluzba/Aktuality/Akcni-plan-pro-rozvoj-lidskych-zdroju.pdf) (PDF), the action plan that builds on it
 - [Pohled úředníka/ce 2024](https://mv.gov.cz/sluzba/clanek/pruzkum-pohled-urednika-ce.aspx), the workforce survey
-- [Úřednický čin roku 2025](https://www.cinroku.cz/oceneni-2025), the award
