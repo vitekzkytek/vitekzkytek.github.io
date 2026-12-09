@@ -12,6 +12,6 @@ After four years of building the Government Analytical Unit from the ground up, 
 
 What I bring: the full research lifecycle from scoping a question with the decision-maker to delivering the answer; microdata, surveys, causal inference and modelling; LLM-based and agentic pipelines; and experience leading projects and juniors.
 
-If that sounds relevant, reach out on [LinkedIn](https://www.linkedin.com/in/vmachacek).
+If that sounds relevant, write to [vitekzkytek@gmail.com](mailto:vitekzkytek@gmail.com) or reach out on [LinkedIn](https://www.linkedin.com/in/vmachacek).
 
 Meanwhile I'm finishing the [occupational licensing project](/projects/occupational-licensing/) and occasionally mixing [music](/music/).

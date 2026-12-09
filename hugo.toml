@@ -34,6 +34,9 @@ Below are a few projects I can actually show.
 """
 
   [[params.socialIcons]]
+    name = "email"
+    url = "mailto:vitekzkytek@gmail.com"
+  [[params.socialIcons]]
     name = "github"
     url = "https://github.com/vitekzkytek"
   [[params.socialIcons]]
