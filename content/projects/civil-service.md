@@ -2,10 +2,10 @@
 title: "Civil Service 2.0"
 date: 2025-12-01
 weight: 20
-summary: "First microdata analysis of ~70,000 Czech civil servants and the first government-wide workforce survey (n = 21k)."
+summary: "First microdata analysis of ~70,000 Czech civil servants and the first government-wide workforce survey (n = 21k). Awarded Úřednický čin roku."
 ---
 
-At the Government Analytical Unit, together with the Section for Civil Service, we ran the first microdata analysis of roughly 70,000 Czech civil servants and the first government-wide workforce survey (21,000 respondents).
+At the Government Analytical Unit, together with the Section for Civil Service of the Ministry of the Interior, we ran the first microdata analysis of roughly 70,000 Czech civil servants and the first government-wide workforce survey (21,000 respondents).
 
 Some findings:
 
@@ -13,6 +13,12 @@ Some findings:
 - attrition among recent hires doubled compared with earlier periods,
 - only 3 % of the workforce is under 30.
 
-The analysis fed into a civil service modernisation roadmap delivered to the government.
+The analysis fed into a civil service modernisation roadmap delivered to the government, and into the government's action plan for human resources development in the civil service.
 
-<!-- TODO: add link to the published report -->
+The project received the **Úřednický čin roku** award (Civil Servant Deed of the Year).
+
+Read more (in Czech):
+
+- [Státní služba 2.0: souhrnná zpráva](https://vlada.gov.cz/assets/Statni_sluzba/Aktuality/Statni-sluzba-2-0_Souhrnna-zprava_1.pdf) (PDF), the study
+- [Akční plán pro rozvoj lidských zdrojů](https://vlada.gov.cz/assets/Statni_sluzba/Aktuality/Akcni-plan-pro-rozvoj-lidskych-zdroju.pdf) (PDF), the action plan that builds on it
+- [Pohled úředníka/ce 2024](https://mv.gov.cz/sluzba/clanek/pruzkum-pohled-urednika-ce.aspx), the workforce survey
