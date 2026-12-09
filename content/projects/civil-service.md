@@ -23,3 +23,9 @@ Read more (in Czech):
 - [Státní služba 2.0: souhrnná zpráva](https://vlada.gov.cz/assets/Statni_sluzba/Aktuality/Statni-sluzba-2-0_Souhrnna-zprava_1.pdf) (PDF), the study
 - [Akční plán pro rozvoj lidských zdrojů](https://vlada.gov.cz/assets/Statni_sluzba/Aktuality/Akcni-plan-pro-rozvoj-lidskych-zdroju.pdf) (PDF), the action plan that builds on it
 - [Pohled úředníka/ce 2024](https://mv.gov.cz/sluzba/clanek/pruzkum-pohled-urednika-ce.aspx), the workforce survey
+
+In the press (in Czech):
+
+- [Ocenění za rok 2025](https://www.cinroku.cz/oceneni-2025), Úřednický čin roku
+- [Úřad vlády i ministerstvo spravedlnosti propouští analytiky…](https://domaci.hn.cz/c1-67962320-ohrozeny-druh-analytici-pracujici-pro-vladu-propousti-je-urad-vlady-a-ministerstvo-spravedlnosti-skoncili-i-na-financich), Hospodářské noviny
+- [Získali cenu, přesto je ruší. Vláda rozpouští vlastní analytický útvar](https://denikn.cz/2262444/ziskali-cenu-presto-je-rusi-vlada-rozpousti-vlastni-analyticky-utvar), Deník N

@@ -20,7 +20,7 @@ disableKinds = ["taxonomy", "term"]
   ShowBreadCrumbs = false
   ShowWordCount = false
   ShowRssButtonInSectionTermList = false
-  hideFooter = false
+  hideFooter = true
   mainSections = ["projects"]
 
   [params.homeInfoParams]
