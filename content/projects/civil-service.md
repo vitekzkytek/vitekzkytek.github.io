@@ -2,24 +2,38 @@
 title: "Civil Service 2.0"
 date: 2025-12-01
 weight: 20
-summary: "First microdata analysis of ~70,000 Czech civil servants and the first government-wide workforce survey (n = 21k). Úřednický čin roku 2025 award for analytical work."
+summary: "What is wrong with the Czech civil service, measured: who joins, who leaves, how they are paid, and what it would take to fix it."
 ---
 
-At the Government Analytical Unit, together with the Section for Civil Service of the Ministry of the Interior, we ran the first microdata analysis of roughly 70,000 Czech civil servants and the first government-wide workforce survey (21,000 respondents).
+### What we worked with
 
-Some findings:
+- microdata from the public-sector salary system and the civil service registry, linked with institutional and fiscal data
+- *Pohled úředníka\*ce* (2024), the first comprehensive survey of civil servants' views on their work
+- in-depth interviews with politicians and senior civil servants
+- findings from pilot projects in recruitment and training
 
-- salary competitiveness has eroded by about 10 % since 2020,
-- attrition among recent hires doubled compared with earlier periods,
-- only 3 % of the workforce is under 30.
+### What we found
 
-The analysis fed into a civil service modernisation roadmap delivered to the government, and into the government's action plan for human resources development in the civil service.
+- **The service is ageing faster than the workforce.** Median age rose from 46 to 49.6 between 2016 and 2025. Only 3.4 % of civil servants are under 30, against 13 % of all workers.
+- **Newcomers leave.** Since 2020, the share of new hires who leave within two years has gone up by 50–100 %.
+- **Pay has fallen behind.** Relative to the rest of the economy, civil service pay has lost more than 10 % since 2020, and it also trails regional government. In real terms, the median salary in 2024 was almost a quarter lower than in 2020.
+- **Performance reviews are a formality.** 98 % of managers receive one of the two highest ratings.
+- **Careers are stuck.** 75 % of today's managers were already working at the same office in 2015. Only 19 % of employees see career opportunities across the service.
 
-The study won the **[Úřednický čin roku 2025](https://vlada.gov.cz/cz/media-centrum/aktualne/oceneni-inspirativnich-projektu-a-osobnosti-verejne-spravy-230052/)** award (Civil Servant Deed of the Year) in the *Analytical work* category, presented in November 2026. The jury called it the most comprehensive data-backed analysis of how the Czech civil service works to date.
+The second half of the study sets out what a "Civil Service 2.0" should look like:
 
-Read more (in Czech):
+- open, skills-based recruitment
+- professional management
+- pay that rewards performance rather than seniority
+- flexibility to move people where they are needed
+- running the service on data
+
+The study won **Úřednický čin roku 2025** in the *Analytical work* category.
+
+### Links (in Czech)
 
 - [Státní služba 2.0](https://vlada.gov.cz/cz/statni_sluzba/aktuality/statni-sluzba-2-0-225598/) on the Office of the Government website
 - [Státní služba 2.0: souhrnná zpráva](https://vlada.gov.cz/assets/Statni_sluzba/Aktuality/Statni-sluzba-2-0_Souhrnna-zprava_1.pdf) (PDF), the study
 - [Akční plán pro rozvoj lidských zdrojů](https://vlada.gov.cz/assets/Statni_sluzba/Aktuality/Akcni-plan-pro-rozvoj-lidskych-zdroju.pdf) (PDF), the action plan that builds on it
 - [Pohled úředníka/ce 2024](https://mv.gov.cz/sluzba/clanek/pruzkum-pohled-urednika-ce.aspx), the workforce survey
+- [Úřednický čin roku 2025](https://www.cinroku.cz/oceneni-2025), the award
