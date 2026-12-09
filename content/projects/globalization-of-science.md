@@ -3,7 +3,6 @@ title: "Globalization of Science"
 date: 2019-05-01
 weight: 30
 summary: "Who publishes where? An interactive report on how internationalised science is, country by country, built on large-scale Scopus data."
-tags: ["IDEA", "bibliometrics", "data viz"]
 ---
 
 An interactive policy report built end-to-end at think-tank IDEA at CERGE-EI: data extraction from Scopus, analysis, and a web visualisation that lets you compare how international the publishing of researchers from each country is.

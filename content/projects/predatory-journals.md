@@ -3,7 +3,6 @@ title: "Predatory and local journals in Scopus"
 date: 2018-06-01
 weight: 40
 summary: "A series of IDEA studies documenting how Czech researchers gamed evaluation metrics by publishing in predatory and low-quality local journals."
-tags: ["IDEA", "bibliometrics", "science policy"]
 ---
 
 A series of studies (in Czech) at think-tank IDEA at CERGE-EI, with Martin Srholec. Using Scopus data, we showed how the Czech research evaluation system rewarded publishing in predatory and local journals — and which institutions did it most. The studies put the topic firmly on the Czech science policy agenda.

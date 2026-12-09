@@ -3,7 +3,6 @@ title: "Civil Service 2.0"
 date: 2025-12-01
 weight: 20
 summary: "First microdata analysis of ~70,000 Czech civil servants and the first government-wide workforce survey (n = 21k)."
-tags: ["VAÚ", "microdata", "survey"]
 ---
 
 At the Government Analytical Unit, together with the Section for Civil Service, we ran the first microdata analysis of roughly 70,000 Czech civil servants and the first government-wide workforce survey (21,000 respondents).

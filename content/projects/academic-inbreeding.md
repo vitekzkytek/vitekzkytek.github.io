@@ -3,7 +3,6 @@ title: "Academic inbreeding and researcher mobility"
 date: 2022-01-01
 weight: 35
 summary: "Bibliometric evidence on how often researchers stay at the institution that trained them, and how internationally mobile they are, compared across countries."
-tags: ["bibliometrics", "science policy", "CWTS"]
 ---
 
 How many researchers spend their whole career at the university where they got their degree? And how many ever work abroad? Using large-scale bibliometric data, we traced researchers' institutional affiliations over their careers to measure academic inbreeding and international mobility, and compared countries.
