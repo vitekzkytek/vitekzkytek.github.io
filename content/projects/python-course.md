@@ -15,4 +15,4 @@ What it covered:
 
 Students regularly ranked it among the best courses in the faculty's evaluations, and it keeps running after I stopped teaching it.
 
-<!-- TODO: link to course materials / repository -->
+Course materials: [github.com/vitekzkytek/PythonDataIES](https://github.com/vitekzkytek/PythonDataIES)
