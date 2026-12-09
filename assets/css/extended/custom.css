@@ -24,3 +24,8 @@
 .post-entry .entry-header h2 { font-size: 20px; }
 .post-entry:hover .entry-header h2 { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 :root:not([data-theme="dark"]) { --divider: rgb(218, 218, 218); }
+
+/* Social icons on the About page */
+.post-content .social-icons { margin-top: -8px; }
+.post-content .social-icons a { box-shadow: none; }
+.post-content .social-icons a:first-of-type { padding-inline-start: 0; }

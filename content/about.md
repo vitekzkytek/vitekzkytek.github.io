@@ -29,4 +29,6 @@ From 2019 to 2023 I also designed and taught *Data Processing in Python* at IES,
 
 ### Contact
 
-[vitekzkytek@gmail.com](mailto:vitekzkytek@gmail.com) · [GitHub](https://github.com/vitekzkytek) · [LinkedIn](https://www.linkedin.com/in/vmachacek)
+[vitekzkytek@gmail.com](mailto:vitekzkytek@gmail.com)
+
+{{< social >}}
