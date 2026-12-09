@@ -5,7 +5,7 @@ weight: 48
 summary: "A university course I designed from scratch and taught at Charles University. It's still running and regularly ranks among the top-rated courses."
 ---
 
-From 2019 to 2023 I designed and taught *Data Processing in Python* at the Institute of Economic Studies, Charles University. The course was built from scratch for economics students who want to work with real data, not just run regressions on clean datasets.
+From 2019 to 2023 I designed and taught *Data Processing in Python* at the Institute of Economic Studies, Charles University, together with Martin Hronec and Jan Šíla. The course was built from scratch for economics students who want to work with real data, not just run regressions on clean datasets.
 
 What it covered:
 
