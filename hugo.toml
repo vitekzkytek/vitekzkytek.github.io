@@ -30,8 +30,6 @@ Economist and data scientist bringing data, modern research methods and AI into 
 
 I'm one of the founders of the Government Analytical Unit at the Office of the Government of Czechia, where analysis is meant to inform ministerial decisions directly. Before that: think-tank [IDEA at CERGE-EI](https://idea.cerge-ei.cz/), Prague's [Golemio](https://golemio.cz/) data platform, and a Ph.D. in economics from Charles University.
 
-**Right now I'm looking for my next role** — [more on that](/now/).
-
 Below are a few projects I can actually show.
 """
 
@@ -49,10 +47,6 @@ Below are a few projects I can actually show.
     url = "https://soundcloud.com/vitekzkytek"
 
 [menu]
-  [[menu.main]]
-    name = "Now"
-    url = "/now/"
-    weight = 5
   [[menu.main]]
     name = "Projects"
     url = "/projects/"
