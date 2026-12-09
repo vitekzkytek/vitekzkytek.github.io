@@ -3,3 +3,8 @@
 .post-content h2 { font-size: 22px; }
 .post-content h3 { font-size: 19px; }
 .post-title { font-size: 32px; }
+
+/* Grey background and grey body text everywhere (light mode), like the homepage */
+:root:not([data-theme="dark"]) body { background: var(--code-bg); }
+.post-content { color: var(--secondary); }
+.post-content strong, .post-content h2, .post-content h3 { color: var(--primary); }
