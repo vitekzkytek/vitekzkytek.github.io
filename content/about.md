@@ -8,8 +8,6 @@ hideMeta: true
 
 I'm an economist and data scientist working on public policy.
 
-Since 2022 I've been at the **Government Analytical Unit** (VAÚ) at the Office of the Government of Czechia. It's been a ride to bring evidence-based into the government..
-
 <div style="clear:both"></div>
 
 ### Contact
