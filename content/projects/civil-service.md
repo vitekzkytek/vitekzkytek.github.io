@@ -5,7 +5,7 @@ weight: 20
 summary: "What is wrong with the Czech civil service, measured: who joins, who leaves, how they are paid, and what it would take to fix it. Winner of Úřednický čin roku 2025."
 ---
 
-A first-of-its-kind analysis identifying problems in the Czech civil service, measured: who joins, who leaves, how they are paid, and what it would take to fix it.
+A first-of-its-kind analysis in Czechia identifying problems in the Czech civil service, measured: who joins, who leaves, how they are paid, and what it would take to fix it.
 
 ### What we worked with
 
@@ -18,6 +18,9 @@ A first-of-its-kind analysis identifying problems in the Czech civil service, me
 
 - **The service is ageing faster than the workforce.** Median age rose from 46 to 49.6 between 2016 and 2025. Only 3.4 % of civil servants are under 30, against 13 % of all workers.
 - **Newcomers leave.** Since 2020, the share of new hires who leave within two years has gone up by 50–100 %.
+
+<img src="/images/retention_probability.png" alt="Vít Macháček" style="width:80%;margin:0 0 1rem 1.5rem;">
+
 - **Pay has fallen behind.** Relative to the rest of the economy, civil service pay has lost more than 10 % since 2020, and it also trails regional government. In real terms, the median salary in 2024 was almost a quarter lower than in 2020.
 - **Performance reviews are a formality.** 98 % of managers receive one of the two highest ratings.
 - **Careers are stuck.** 75 % of today's managers were already working at the same office in 2015. Only 19 % of employees see career opportunities across the service.
