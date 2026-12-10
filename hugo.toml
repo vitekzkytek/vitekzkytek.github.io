@@ -52,7 +52,7 @@ Below are a few projects I can actually show.
 
 [menu]
   [[menu.main]]
-    name = "About"
+    name = "Work"
     url = "/about/"
     weight = 30
   [[menu.main]]
