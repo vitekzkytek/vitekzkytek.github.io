@@ -36,3 +36,7 @@ To know whether to trust it, we built a benchmark from primary sources by hand. 
 **Policy needs candidates, not perfect data.** The data points to what could be simplified. Only the final recommendation has to be checked by hand.
 
 The same approach should work wherever the information is online and the output can be defined: product rules, building permits, subsidies, or gold-plating of EU law.
+
+### Links
+
+- [Source code](https://code.gov.cz/vladni-analyticky-utvar/antibyro/regulovane-profese) — the whole pipeline is open source on code.gov.cz
