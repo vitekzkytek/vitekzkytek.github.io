@@ -39,4 +39,5 @@ The same approach should work wherever the information is online and the output 
 
 ### Links
 
+- [Regulated professions explorer](/regulated-professions-explorer/) — interactive visualisation of the data
 - [Source code](https://code.gov.cz/vladni-analyticky-utvar/antibyro/regulovane-profese) — the whole pipeline is open source on code.gov.cz
