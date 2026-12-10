@@ -2,6 +2,7 @@
 title: "Occupational licensing — AI for deregulation"
 date: 2026-06-01
 weight: 10
+draft: true
 summary: "AI agents that read the law of 48 jurisdictions and mapped entry barriers in 53 professions — work that would take human researchers years."
 ---
 
