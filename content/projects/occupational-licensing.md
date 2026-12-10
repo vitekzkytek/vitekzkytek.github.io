@@ -7,6 +7,8 @@ summary: "AI agents that read the law of 48 jurisdictions and mapped entry barri
 
 Roughly one in five workers in the US and the EU needs a state licence to do their job. Nobody really knows what those licences require across countries. The best existing datasets took teams years and cover a single country. So we set out to do it with AI agents instead of human coders. It is the first AI-driven deregulation project in Czechia, and collecting the data alone started a reform discussion inside the government.
 
+**[→ Explore the data in the interactive explorer](/regulated-professions-explorer/)**
+
 ### What we built
 
 An agentic pipeline: give it a profession and a country, and it searches the web in the local language, reads the legislation and returns structured data on which licences exist, what it takes to get one, and which activities only licence holders may do. A separate model turns the agent's report into data and may not add anything from its own knowledge, so every value traces back to a statute.
@@ -20,7 +22,7 @@ To know whether to trust it, we built a benchmark from primary sources by hand. 
 ### What it found
 
 ![How each profession is regulated in each jurisdiction](/images/licensing/heatmap.png)
-*How 53 professions are regulated in 48 jurisdictions. Dark blue: licence only; light blue: licensed core with an open fringe; orange: registration or certification only; grey: unregulated. Czechia is outlined.*
+*How 53 professions are regulated in 48 jurisdictions ([explore interactively](/regulated-professions-explorer/)). Dark blue: licence only; light blue: licensed core with an open fringe; orange: registration or certification only; grey: unregulated. Czechia is outlined.*
 
 - **Czechia licenses almost everything.** At least part of 52 of the 53 professions needs a licence, and getting one takes longer than the median abroad.
 - **The same licence means different things.** An architect is mandatory above 40 m² in Wallonia but only above 600 m² in Ontario. Legal advice is an open market in Poland, the Nordics and the UK. In Czechia only advocates may give it.
