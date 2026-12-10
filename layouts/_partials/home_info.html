@@ -4,10 +4,12 @@
         <h1>{{ .Title | markdownify }}</h1>
     </header>
     <div class="entry-content md-content">
+        <img class="home-photo" src="/images/vitek.jpg" alt="Vít Macháček">
         {{ $opts := dict "display" "block" }}
         {{ .Content | $.Page.RenderString $opts }}
     </div>
     <footer class="entry-footer">
+        {{ partial "social_icons.html" (dict) }}
     </footer>
 </article>
 {{- end -}}
