@@ -19,7 +19,10 @@ A first-of-its-kind analysis in Czechia identifying problems in the Czech civil 
 - **The service is ageing faster than the workforce.** Median age rose from 46 to 49.6 between 2016 and 2025. Only 3.4 % of civil servants are under 30, against 13 % of all workers.
 - **Newcomers leave.** Since 2020, the share of new hires who leave within two years has gone up by 50–100 %.
 
-<img src="/images/retention_probability.png" alt="Probability of remaining in service X months after joining, by cohort: 2016–2018, 2019–2021 and since 2022" style="width:100%;max-width:720px;margin:0.5rem auto 1rem;display:block;">
+<figure class="chart">
+<figcaption>Probability of remaining in service X months after joining, by year of joining</figcaption>
+<img src="/images/retention_probability.png" alt="Line chart: probability of remaining in service by months since joining, for civil servants who joined in 2016–2018, 2019–2021 and since 2022. Each newer cohort leaves faster.">
+</figure>
 
 - **Pay has fallen behind.** Relative to the rest of the economy, civil service pay has lost more than 10 % since 2020, and it also trails regional government. In real terms, the median salary in 2024 was almost a quarter lower than in 2020.
 - **Performance reviews are a formality.** 98 % of managers receive one of the two highest ratings.
