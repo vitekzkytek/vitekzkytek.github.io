@@ -45,12 +45,11 @@ Housing need is expensive for the state. People without a stable home are sicker
 
 ### Why I think it mattered
 
-Parliament passed the act in 2025; an earlier social housing bill had failed in 2017. The model was not the only reason, and its effect is hard to prove. But it changed the question. Instead of "can we afford social housing?" the debate became "which mix of tools works, and what does it cost?".
+Parliament passed the act in 2025. An earlier social housing bill had stalled in parliament in 2017 and died at the end of the term. The model was not the only reason, and its effect is hard to prove. But it changed the question. Instead of "can we afford social housing?" the debate became "which mix of tools works, and what does it cost?".
 
 The model is also simple to run with different inputs, so we could answer "what if" questions while the act was being negotiated. Once the system runs, it will be recalibrated on real data.
 
 ### Links
 
 - [Source code of the model](https://github.com/vitekzkytek/SocialHousingModel) on GitHub (Python)
-
-<!-- TODO: add link to the RIA -->
+- [The bill in parliament](https://www.psp.cz/sqw/historie.sqw?o=9&t=729) (in Czech), parliamentary print 729, with the regulatory impact assessment
