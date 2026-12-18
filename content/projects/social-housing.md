@@ -52,4 +52,5 @@ The model is also simple to run with different inputs, so we could answer "what 
 ### Links
 
 - [Source code of the model](https://github.com/vitekzkytek/SocialHousingModel) on GitHub (Python)
-- [The bill in parliament](https://www.psp.cz/sqw/historie.sqw?o=9&t=729) (in Czech), parliamentary print 729, with the regulatory impact assessment
+- [Regulatory impact assessment](https://www.psp.cz/sqw/text/orig2.sqw?idd=243048) (PDF, in Czech) — the model and the CBA are in chapters 4 and 5
+- [The bill in parliament](https://www.psp.cz/sqw/historie.sqw?o=9&t=729) (in Czech), parliamentary print 729
