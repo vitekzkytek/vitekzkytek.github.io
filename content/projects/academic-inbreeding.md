@@ -22,8 +22,9 @@ The data come from Dimensions, a bibliometric database with over 100 million doc
 ### What it found
 
 <figure class="chart">
-<figcaption>Share of insiders by university, 2018</figcaption>
-<img src="/images/inbreeding/map.png" alt="World map with one dot per university, sized by number of researchers. Universities in the United States, Canada, Western and Northern Europe and Australia are blue, with low shares of insiders. Universities in Southern, Central and Eastern Europe are dark red, with high shares. China, Brazil and India are mixed.">
+<figcaption>Share of insiders by university, 2018 (hover or tap a dot, search, zoom)</figcaption>
+<iframe src="/inbreeding-map/" title="Interactive map: share of insiders at 1,130 universities. Hover or tap a dot for details." style="display:block;width:100%;height:440px;border:0" loading="lazy"></iframe>
+<noscript><img src="/images/inbreeding/map.png" alt="World map with one dot per university, sized by number of researchers. Universities in the United States, Canada, Western and Northern Europe and Australia are blue, with low shares of insiders. Universities in Southern, Central and Eastern Europe are dark red, with high shares. China, Brazil and India are mixed."></noscript>
 </figure>
 
 - **A typical university hires half from its own ranks.** On average 49 % of researchers are insiders, 36 % domestic outsiders and 15 % foreign outsiders. The range is huge: from 5 % insiders to over 90 %.
