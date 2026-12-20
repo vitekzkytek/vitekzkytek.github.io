@@ -27,7 +27,7 @@ button{font-family:inherit;font-size:15px;font-weight:600;min-width:40px;min-hei
 svg{display:block;width:100%;height:auto;aspect-ratio:350/136}
 #land path{fill:var(--land);stroke:var(--stroke);stroke-width:.6;vector-effect:non-scaling-stroke}
 #dots circle{stroke:var(--stroke);stroke-width:.7;vector-effect:non-scaling-stroke;cursor:pointer}
-#dots circle.hl{stroke:var(--ink);stroke-width:2.2}
+#hl{fill:none;stroke:var(--ink);stroke-width:2.2;vector-effect:non-scaling-stroke;pointer-events:none}
 #tip{position:absolute;z-index:4;pointer-events:none;width:260px;background:var(--panel);border:1px solid var(--rule);border-radius:8px;padding:9px 11px;box-shadow:0 8px 24px #0003;font-size:13.5px;display:none}
 #tip h3{margin:0;font-size:14.5px;line-height:1.3}#tip .c{color:var(--mute);font-size:12.5px;margin-bottom:6px}
 .stack{display:flex;height:11px;border-radius:3px;overflow:hidden;margin:6px 0}
@@ -60,8 +60,9 @@ const base = {x: -170, y: -78, w: 350, h: 136};
 let vb = {...base}, pinned = null;
 $('dots').innerHTML = U.map((u, i) => `<circle data-i="${i}" cx="${u[6]}" cy="${-u[7]}" fill="${col(u[3])}"/>`).join('');
 const dots = [...$('dots').children];
+const hl = document.createElementNS('http://www.w3.org/2000/svg', 'circle'); hl.id = 'hl'; hl.style.display = 'none'; svg.appendChild(hl);
 const radius = () => { const z = base.w / vb.w, k = 0.045 / Math.pow(z, 0.75); dots.forEach((c, i) => c.setAttribute('r', (Math.sqrt(U[i][2]) * k + 0.35 / Math.pow(z, 0.75)).toFixed(3))); };
-const apply = () => { svg.setAttribute('viewBox', `${vb.x} ${vb.y} ${vb.w} ${vb.h}`); radius(); if (pinned !== null) place(pinned); };
+const apply = () => { svg.setAttribute('viewBox', `${vb.x} ${vb.y} ${vb.w} ${vb.h}`); radius(); if (pinned !== null) { show(pinned); place(pinned); } };
 const clamp = () => { vb.w = Math.min(base.w, Math.max(base.w / 40, vb.w)); vb.h = vb.w * base.h / base.w; vb.x = Math.min(base.x + base.w - vb.w, Math.max(base.x, vb.x)); vb.y = Math.min(base.y + base.h - vb.h, Math.max(base.y, vb.y)); };
 const zoomAt = (f, cx, cy) => { const nw = vb.w / f; vb.x = cx - (cx - vb.x) * nw / vb.w; vb.y = cy - (cy - vb.y) * nw / vb.w; vb.w = nw; clamp(); apply(); };
 const toSvg = (ex, ey) => { const r = svg.getBoundingClientRect(); return [vb.x + (ex - r.left) / r.width * vb.w, vb.y + (ey - r.top) / r.height * vb.h]; };
@@ -71,7 +72,7 @@ const show = i => {
   tip.innerHTML = `<h3>${esc(u[0])}</h3><div class="c">${esc(u[1])} · ${u[2].toLocaleString('en')} researchers</div>
   <div class="stack"><i style="width:${u[3]}%;background:var(--ins)"></i><i style="width:${u[4]}%;background:var(--dom)"></i><i style="width:${u[5]}%;background:var(--for)"></i></div>
   <div class="rows"><div><span style="--k:var(--ins)">Insiders</span><b>${pct(u[3])}</b></div><div><span style="--k:var(--dom)">Domestic outsiders</span><b>${pct(u[4])}</b></div><div><span style="--k:var(--for)">Foreign outsiders</span><b>${pct(u[5])}</b></div></div>`;
-  tip.style.display = 'block'; dots.forEach(c => c.classList.remove('hl')); dots[i].classList.add('hl'); dots[i].parentNode.appendChild(dots[i]);
+  tip.style.display = 'block'; const c = dots[i]; hl.setAttribute('cx', c.getAttribute('cx')); hl.setAttribute('cy', c.getAttribute('cy')); hl.setAttribute('r', c.getAttribute('r')); hl.style.display = '';
 };
 const place = i => {
   const u = U[i], r = svg.getBoundingClientRect(), m = map.getBoundingClientRect();
@@ -83,16 +84,17 @@ const place = i => {
   if (tx + w > m.width) tx = x - w - 14; if (tx < 0) tx = Math.max(0, Math.min(m.width - w, x - w / 2));
   tip.style.left = tx + 'px'; tip.style.top = ty + 'px';
 };
-const hide = () => { if (pinned === null) { tip.style.display = 'none'; dots.forEach(c => c.classList.remove('hl')); } };
+const hide = () => { if (pinned === null) { tip.style.display = 'none'; hl.style.display = 'none'; } };
 let drag = null, moved = 0;
-$('dots').addEventListener('pointerover', e => { if (drag || pinned !== null) return; const i = e.target.dataset.i; if (i !== undefined) { show(+i); place(+i); } });
-$('dots').addEventListener('pointerout', hide);
+$('dots').addEventListener('pointerover', e => { if (drag || e.pointerType !== 'mouse') return; const i = e.target.dataset.i; if (i !== undefined) { pinned = null; show(+i); place(+i); } });
+$('dots').addEventListener('pointerout', e => { if (e.pointerType === 'mouse') hide(); });
+map.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse' && !drag) hide(); });
 map.addEventListener('pointerdown', e => { drag = {x: e.clientX, y: e.clientY, vx: vb.x, vy: vb.y}; moved = 0; map.setPointerCapture(e.pointerId); map.classList.add('drag'); });
 map.addEventListener('pointermove', e => { if (!drag) return; const r = svg.getBoundingClientRect(); const dx = e.clientX - drag.x, dy = e.clientY - drag.y; moved = Math.max(moved, Math.abs(dx) + Math.abs(dy)); if (moved < 4) return; vb.x = drag.vx - dx / r.width * vb.w; vb.y = drag.vy - dy / r.height * vb.h; clamp(); apply(); });
 map.addEventListener('pointerup', e => {
   map.classList.remove('drag'); const wasDrag = moved >= 4; drag = null; if (wasDrag) return;
   const el = document.elementFromPoint(e.clientX, e.clientY), i = el?.dataset?.i;
-  if (i !== undefined && el.tagName === 'circle') { pinned = +i; show(pinned); place(pinned); } else { pinned = null; hide(); }
+  if (i !== undefined && el.tagName === 'circle') { if (e.pointerType !== 'mouse') { pinned = +i; show(pinned); place(pinned); } } else { pinned = null; hide(); }
 });
 map.addEventListener('wheel', e => { e.preventDefault(); const [cx, cy] = toSvg(e.clientX, e.clientY); zoomAt(e.deltaY < 0 ? 1.25 : 0.8, cx, cy); }, {passive: false});
 const mid = () => [vb.x + vb.w / 2, vb.y + vb.h / 2];
