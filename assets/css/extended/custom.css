@@ -37,3 +37,10 @@
 .post-content figure.chart figcaption { text-align: left; font-size: 15px; font-weight: 600; color: var(--primary); margin: 0 0 0.5rem; }
 .post-content figure.chart img { display: block; width: 100%; margin: 0; }
 [data-theme="dark"] .post-content figure.chart img { background: rgb(245, 245, 245); border-radius: 8px; padding: 6px; }
+
+/* SVG charts (inlined via the inline-svg shortcode) take their colours from these variables */
+.post-content figure.chart svg.cs { display: block; width: 100%; height: auto; }
+svg.cs { --ink: #1e1e1e; --mute: #6c6c6c; --grid: #d9d9d9; --blue: #1f4e79; --brown: #7b4a1e; --gray: #9a9a9a; --fill-blue: rgba(31, 78, 121, 0.14); --fill-brown: rgba(123, 74, 30, 0.14); font-family: inherit; }
+[data-theme="dark"] svg.cs { --ink: #dadadb; --mute: #9b9c9d; --grid: #3a3b3e; --blue: #7fb0dc; --brown: #d9a066; --gray: #8a8b8e; --fill-blue: rgba(127, 176, 220, 0.16); --fill-brown: rgba(217, 160, 102, 0.16); }
+svg.cs text { fill: var(--mute); font-size: 13px; }
+svg.cs .grid { stroke: var(--grid); stroke-width: 1; }

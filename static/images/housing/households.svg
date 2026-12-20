@@ -1,0 +1,30 @@
+<svg class="cs" role="img" aria-label="Line chart: households in housing need from 2025 to 2039. With no reform the number grows from 67,000 to 81,000. Housing only reaches 71,000, counselling and social work only 51,000, the act with all tools 42,000, and the act with twice as many flats 32,000." viewBox="0 0 720 380" xmlns="http://www.w3.org/2000/svg">
+<line class="grid" x1="52" x2="458" y1="348" y2="348"/>
+<text x="44" y="352" text-anchor="end">0k</text>
+<line class="grid" x1="52" x2="458" y1="273.778" y2="273.778"/>
+<text x="44" y="277.778" text-anchor="end">20k</text>
+<line class="grid" x1="52" x2="458" y1="199.556" y2="199.556"/>
+<text x="44" y="203.556" text-anchor="end">40k</text>
+<line class="grid" x1="52" x2="458" y1="125.333" y2="125.333"/>
+<text x="44" y="129.333" text-anchor="end">60k</text>
+<line class="grid" x1="52" x2="458" y1="51.111" y2="51.111"/>
+<text x="44" y="55.111" text-anchor="end">80k</text>
+<text x="52" y="372" text-anchor="middle">2025</text>
+<text x="110" y="372" text-anchor="middle">2027</text>
+<text x="168" y="372" text-anchor="middle">2029</text>
+<text x="226" y="372" text-anchor="middle">2031</text>
+<text x="284" y="372" text-anchor="middle">2033</text>
+<text x="342" y="372" text-anchor="middle">2035</text>
+<text x="400" y="372" text-anchor="middle">2037</text>
+<text x="458" y="372" text-anchor="middle">2039</text>
+<path d="M52,99.356 L81,103.08 L110,98.978 L139,93.723 L168,88.024 L197,82.466 L226,77.22 L255,72.325 L284,67.773 L313,63.547 L342,59.628 L371,55.993 L400,52.622 L429,49.5 L458,46.604" fill="none" style="stroke:var(--brown)" stroke-width="3" stroke-linejoin="round"/>
+<text x="468" y="50.604" style="fill:var(--brown);font-weight:700">No reform  81k</text>
+<path d="M52,99.356 L81,101.489 L110,99.053 L139,96.899 L168,95.472 L197,94.277 L226,93.069 L255,91.919 L284,90.851 L313,89.864 L342,88.956 L371,88.124 L400,87.36 L429,86.663 L458,86.024" fill="none" style="stroke:var(--gray)" stroke-width="2" stroke-linejoin="round"/>
+<text x="468" y="90.024" style="fill:var(--gray);font-weight:400">Housing only  71k</text>
+<path d="M52,99.356 L81,102.446 L110,107.691 L139,117.418 L168,124.689 L197,130.866 L226,136.105 L255,140.608 L284,144.501 L313,147.871 L342,150.791 L371,153.326 L400,155.523 L429,157.43 L458,159.086" fill="none" style="stroke:var(--gray)" stroke-width="2" stroke-linejoin="round"/>
+<text x="468" y="163.086" style="fill:var(--gray);font-weight:400">Counselling and social work only  51k</text>
+<path d="M52,99.356 L81,102.446 L110,110.224 L139,123.624 L168,135.477 L197,145.859 L226,154.715 L255,162.346 L284,168.95 L313,174.67 L342,179.629 L371,183.934 L400,187.668 L429,190.912 L458,193.73" fill="none" style="stroke:var(--blue)" stroke-width="3" stroke-linejoin="round"/>
+<text x="468" y="197.73" style="fill:var(--blue);font-weight:700">The act (all tools)  42k</text>
+<path d="M52,99.356 L81,102.446 L110,112.753 L139,129.838 L168,146.292 L197,160.591 L226,172.895 L255,183.549 L284,192.788 L313,200.806 L342,207.764 L371,213.811 L400,219.066 L429,223.639 L458,227.617" fill="none" style="stroke:var(--blue)" stroke-width="2" stroke-dasharray="6 5" stroke-linejoin="round"/>
+<text x="468" y="231.617" style="fill:var(--blue);font-weight:700">The act, twice as many flats  32k</text>
+</svg>

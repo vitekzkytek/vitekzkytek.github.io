@@ -23,7 +23,7 @@ The model compares four policy options. The act as proposed uses all the tools t
 
 <figure class="chart">
 <figcaption>Households in housing need under each policy option, 2025–2039</figcaption>
-<img src="/images/housing/households.png" alt="Line chart: households in housing need from 2025 to 2039. With no reform the number grows from 67,000 to 81,000. Housing only reaches 71,000, counselling and social work only 51,000, the act with all tools 42,000, and the act with twice as many flats 32,000.">
+{{< inline-svg "images/housing/households.svg" >}}
 </figure>
 
 - **Without reform, housing need grows**, from 67,000 to 81,000 households by 2039.
@@ -37,7 +37,7 @@ Housing need is expensive for the state. People without a stable home are sicker
 
 <figure class="chart">
 <figcaption>Yearly public costs: running the system plus the costs of housing need (CZK)</figcaption>
-<img src="/images/housing/costs.png" alt="Line chart: yearly public costs from 2025 to 2039. With no reform they rise from 3.1 to 4.0 billion CZK. With the act they start at 4.1 billion, fall below the no-reform line around 2032 and reach 3.2 billion in 2039.">
+{{< inline-svg "images/housing/costs.svg" >}}
 </figure>
 
 - **The act pays for itself.** It costs about CZK 1 bn a year more at the start. Around 2032 the savings catch up, and by 2039 the state saves almost CZK 1 bn a year.

@@ -1,0 +1,65 @@
+<svg class="cs" role="img" aria-label="Bar chart. Kazakhstan 17.0 %, Indonesia 16.7 %, Iraq 12.9 %, Albania 12.1 %, Malaysia 11.6 %, India 9.7 %, then Oman, Yemen, Nigeria, Sudan, Jordan, Morocco, Syria, the Philippines, Egypt, Palestine, Tajikistan, South Korea, Libya and Brunei between 8 and 5 %. The average across all 172 countries is 2.6 %." viewBox="0 0 720 512" xmlns="http://www.w3.org/2000/svg">
+<text x="142" y="20" text-anchor="end" style="fill:var(--ink)">Kazakhstan</text>
+<rect x="150" y="7" width="510" height="17" style="fill:var(--blue)"/>
+<text x="666" y="20" style="fill:var(--blue)">17.0 %</text>
+<text x="142" y="44" text-anchor="end" style="fill:var(--ink)">Indonesia</text>
+<rect x="150" y="31" width="501.9" height="17" style="fill:var(--blue)"/>
+<text x="657.9" y="44" style="fill:var(--blue)">16.7 %</text>
+<text x="142" y="68" text-anchor="end" style="fill:var(--ink)">Iraq</text>
+<rect x="150" y="55" width="388.2" height="17" style="fill:var(--blue)"/>
+<text x="544.2" y="68" style="fill:var(--blue)">12.9 %</text>
+<text x="142" y="92" text-anchor="end" style="fill:var(--ink)">Albania</text>
+<rect x="150" y="79" width="362.4" height="17" style="fill:var(--blue)"/>
+<text x="518.4" y="92" style="fill:var(--blue)">12.1 %</text>
+<text x="142" y="116" text-anchor="end" style="fill:var(--ink)">Malaysia</text>
+<rect x="150" y="103" width="348" height="17" style="fill:var(--blue)"/>
+<text x="504" y="116" style="fill:var(--blue)">11.6 %</text>
+<text x="142" y="140" text-anchor="end" style="fill:var(--ink)">India</text>
+<rect x="150" y="127" width="289.5" height="17" style="fill:var(--blue)"/>
+<text x="445.5" y="140" style="fill:var(--blue)">9.7 %</text>
+<text x="142" y="164" text-anchor="end" style="fill:var(--ink)">Oman</text>
+<rect x="150" y="151" width="247.5" height="17" style="fill:var(--blue)"/>
+<text x="403.5" y="164" style="fill:var(--blue)">8.2 %</text>
+<text x="142" y="188" text-anchor="end" style="fill:var(--ink)">Yemen</text>
+<rect x="150" y="175" width="233.7" height="17" style="fill:var(--blue)"/>
+<text x="389.7" y="188" style="fill:var(--blue)">7.8 %</text>
+<text x="142" y="212" text-anchor="end" style="fill:var(--ink)">Nigeria</text>
+<rect x="150" y="199" width="219.3" height="17" style="fill:var(--blue)"/>
+<text x="375.3" y="212" style="fill:var(--blue)">7.3 %</text>
+<text x="142" y="236" text-anchor="end" style="fill:var(--ink)">Sudan</text>
+<rect x="150" y="223" width="216" height="17" style="fill:var(--blue)"/>
+<text x="372" y="236" style="fill:var(--blue)">7.2 %</text>
+<text x="142" y="260" text-anchor="end" style="fill:var(--ink)">Jordan</text>
+<rect x="150" y="247" width="215.7" height="17" style="fill:var(--blue)"/>
+<text x="371.7" y="260" style="fill:var(--blue)">7.2 %</text>
+<text x="142" y="284" text-anchor="end" style="fill:var(--ink)">Morocco</text>
+<rect x="150" y="271" width="208.5" height="17" style="fill:var(--blue)"/>
+<text x="364.5" y="284" style="fill:var(--blue)">7.0 %</text>
+<text x="142" y="308" text-anchor="end" style="fill:var(--ink)">Syria</text>
+<rect x="150" y="295" width="206.4" height="17" style="fill:var(--blue)"/>
+<text x="362.4" y="308" style="fill:var(--blue)">6.9 %</text>
+<text x="142" y="332" text-anchor="end" style="fill:var(--ink)">Philippines</text>
+<rect x="150" y="319" width="200.4" height="17" style="fill:var(--blue)"/>
+<text x="356.4" y="332" style="fill:var(--blue)">6.7 %</text>
+<text x="142" y="356" text-anchor="end" style="fill:var(--ink)">Egypt</text>
+<rect x="150" y="343" width="199.5" height="17" style="fill:var(--blue)"/>
+<text x="355.5" y="356" style="fill:var(--blue)">6.7 %</text>
+<text x="142" y="380" text-anchor="end" style="fill:var(--ink)">Palestine</text>
+<rect x="150" y="367" width="196.8" height="17" style="fill:var(--blue)"/>
+<text x="352.8" y="380" style="fill:var(--blue)">6.6 %</text>
+<text x="142" y="404" text-anchor="end" style="fill:var(--ink)">Tajikistan</text>
+<rect x="150" y="391" width="194.4" height="17" style="fill:var(--blue)"/>
+<text x="350.4" y="404" style="fill:var(--blue)">6.5 %</text>
+<text x="142" y="428" text-anchor="end" style="fill:var(--ink)">South Korea</text>
+<rect x="150" y="415" width="191.1" height="17" style="fill:var(--blue)"/>
+<text x="347.1" y="428" style="fill:var(--blue)">6.4 %</text>
+<text x="142" y="452" text-anchor="end" style="fill:var(--ink)">Libya</text>
+<rect x="150" y="439" width="181.8" height="17" style="fill:var(--blue)"/>
+<text x="337.8" y="452" style="fill:var(--blue)">6.1 %</text>
+<text x="142" y="476" text-anchor="end" style="fill:var(--ink)">Brunei</text>
+<rect x="150" y="463" width="163.2" height="17" style="fill:var(--blue)"/>
+<text x="319.2" y="476" style="fill:var(--blue)">5.4 %</text>
+<text x="142" y="500" text-anchor="end" style="fill:var(--ink)">All 172 countries</text>
+<rect x="150" y="487" width="76.8" height="17" style="fill:var(--gray)"/>
+<text x="232.8" y="500" style="fill:var(--gray)">2.6 %</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg class="cs" role="img" aria-label="Line chart: yearly public costs from 2025 to 2039. With no reform they rise from 3.1 to 4.0 billion CZK. With the act they start at 4.1 billion, fall below the no-reform line around 2032 and reach 3.2 billion in 2039." viewBox="0 0 720 340" xmlns="http://www.w3.org/2000/svg">
+<line class="grid" x1="52" x2="495" y1="308" y2="308"/>
+<text x="44" y="312" text-anchor="end">0 bn</text>
+<line class="grid" x1="52" x2="495" y1="249.2" y2="249.2"/>
+<text x="44" y="253.2" text-anchor="end">1 bn</text>
+<line class="grid" x1="52" x2="495" y1="190.4" y2="190.4"/>
+<text x="44" y="194.4" text-anchor="end">2 bn</text>
+<line class="grid" x1="52" x2="495" y1="131.6" y2="131.6"/>
+<text x="44" y="135.6" text-anchor="end">3 bn</text>
+<line class="grid" x1="52" x2="495" y1="72.8" y2="72.8"/>
+<text x="44" y="76.8" text-anchor="end">4 bn</text>
+<line class="grid" x1="52" x2="495" y1="14" y2="14"/>
+<text x="44" y="18" text-anchor="end">5 bn</text>
+<text x="52" y="332" text-anchor="middle">2025</text>
+<text x="115.286" y="332" text-anchor="middle">2027</text>
+<text x="178.571" y="332" text-anchor="middle">2029</text>
+<text x="241.857" y="332" text-anchor="middle">2031</text>
+<text x="305.143" y="332" text-anchor="middle">2033</text>
+<text x="368.429" y="332" text-anchor="middle">2035</text>
+<text x="431.714" y="332" text-anchor="middle">2037</text>
+<text x="495" y="332" text-anchor="middle">2039</text>
+<path d="M52,67.092 L83.643,58.458 L115.286,59.327 L146.929,65.834 L178.571,75.161 L210.214,83.484 L241.857,90.615 L273.5,96.765 L273.5,94.798 L241.857,98.77 L210.214,103.043 L178.571,107.62 L146.929,112.48 L115.286,117.486 L83.643,121.497 L52,123.651Z" style="fill:var(--fill-brown)"/>
+<path d="M241.857,98.77 L273.5,94.798 L305.143,91.115 L336.786,87.699 L368.429,84.533 L400.071,81.601 L431.714,78.882 L463.357,76.362 L495,74.03 L495,121.838 L463.357,119.614 L431.714,117.047 L400.071,114.072 L368.429,110.635 L336.786,106.664 L305.143,102.072 L273.5,96.765 L241.857,90.615Z" style="fill:var(--fill-blue)"/>
+<text x="124.779" y="83.384" text-anchor="middle" style="fill:var(--brown)"><tspan x="124.779" dy="0">reform costs</tspan><tspan x="124.779" dy="17">more</tspan></text>
+<text x="400.071" y="102.2" text-anchor="middle" style="fill:var(--blue)"><tspan x="400.071" dy="0">reform saves money</tspan></text>
+<path d="M52,123.651 L83.643,121.497 L115.286,117.486 L146.929,112.48 L178.571,107.62 L210.214,103.043 L241.857,98.77 L273.5,94.798 L305.143,91.115 L336.786,87.699 L368.429,84.533 L400.071,81.601 L431.714,78.882 L463.357,76.362 L495,74.03" fill="none" style="stroke:var(--brown)" stroke-width="3" stroke-linejoin="round"/>
+<text x="505" y="78.03" style="fill:var(--brown);font-weight:700">No reform  4.0 bn</text>
+<path d="M52,67.092 L83.643,58.458 L115.286,59.327 L146.929,65.834 L178.571,75.161 L210.214,83.484 L241.857,90.615 L273.5,96.765 L305.143,102.072 L336.786,106.664 L368.429,110.635 L400.071,114.072 L431.714,117.047 L463.357,119.614 L495,121.838" fill="none" style="stroke:var(--blue)" stroke-width="3" stroke-linejoin="round"/>
+<text x="505" y="125.838" style="fill:var(--blue);font-weight:700">The act  3.2 bn</text>
+</svg>

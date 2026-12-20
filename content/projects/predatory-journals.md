@@ -26,7 +26,7 @@ Beall's lists have flaws. They are not transparent, they cover mostly English-la
 
 <figure class="chart">
 <figcaption>Share of articles in suspected predatory journals, top 20 countries, 2015–2017</figcaption>
-<img src="/images/predatory/top20.png" alt="Bar chart. Kazakhstan 17.0 %, Indonesia 16.7 %, Iraq 12.9 %, Albania 12.1 %, Malaysia 11.6 %, India 9.7 %, then Oman, Yemen, Nigeria, Sudan, Jordan, Morocco, Syria, the Philippines, Egypt, Palestine, Tajikistan, South Korea, Libya and Brunei between 8 and 5 %. The average across all 172 countries is 2.6 %.">
+{{< inline-svg "images/predatory/top20.svg" >}}
 </figure>
 
 - **Huge differences between countries.** In Kazakhstan and Indonesia about one article in six went to a suspected predatory journal. In some countries there were none at all.
