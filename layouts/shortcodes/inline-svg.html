@@ -1,0 +1,2 @@
+{{- /* Inline an SVG from static/ so it can follow the site's light/dark theme. Usage: {{< inline-svg "images/licensing/pipeline.svg" >}} */ -}}
+{{- readFile (printf "static/%s" (.Get 0)) | safeHTML -}}

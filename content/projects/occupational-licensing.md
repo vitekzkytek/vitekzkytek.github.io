@@ -13,7 +13,7 @@ Roughly one in five workers in the US and the EU needs a state licence to do the
 
 An agentic pipeline: give it a profession and a country, and it searches the web in the local language, reads the legislation and returns structured data on which licences exist, what it takes to get one, and which activities only licence holders may do. A separate model turns the agent's report into data and may not add anything from its own knowledge, so every value traces back to a statute.
 
-![How one profession × country pair is processed](/images/licensing/pipeline.svg)
+{{< inline-svg "images/licensing/pipeline.svg" >}}
 
 In one run of about 16 hours it covered **53 professions in 48 jurisdictions**: the whole EU, 15 other OECD countries and 6 US states. That is 2,544 profession × country pairs, 6,451 regulatory regimes and over 20,000 reserved activities. The run cost about USD 2,000, under a dollar per pair. The latest edition of License to Work, a US study of 102 occupations, took over two years of manual work.
 
