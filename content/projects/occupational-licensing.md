@@ -9,6 +9,8 @@ Roughly one in five workers in the US and the EU needs a state licence to do the
 
 **<a href="/regulated-professions-explorer/" target="_blank" rel="noopener">→ Explore the data in the interactive explorer</a>**
 
+**<a href="https://arxiv.org/abs/2612.33717" target="_blank" rel="noopener">→ Read the paper on arXiv</a>**
+
 ### What we built
 
 An agentic pipeline: give it a profession and a country, and it searches the web in the local language, reads the legislation and returns structured data on which licences exist, what it takes to get one, and which activities only licence holders may do. A separate model turns the agent's report into data and may not add anything from its own knowledge, so every value traces back to a statute.
@@ -40,6 +42,7 @@ The same approach should work wherever the information is online and the output 
 
 ### Links
 
+- Macháček, V., Hájková, K., & Růt, Š. (2026). *Automated Collection of Data on Occupational Regulation Using AI Agents.* [arXiv:2612.33717](https://arxiv.org/abs/2612.33717)
 - <a href="/regulated-professions-explorer/" target="_blank" rel="noopener">Regulated professions explorer</a> — interactive visualisation of the data
 - [Dataset on Zenodo](https://doi.org/10.5281/zenodo.25398110) — all 2,544 pairs with the agents' research reports, the codebook and the benchmark
 - [Source code](https://code.gov.cz/vladni-analyticky-utvar/antibyro/regulovane-profese) — the whole pipeline is open source on code.gov.cz
