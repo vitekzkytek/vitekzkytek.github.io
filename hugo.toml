@@ -56,6 +56,10 @@ Below are a few projects I can actually show.
     url = "/"
     weight = 30
   [[menu.main]]
+    name = "CV"
+    url = "/vit-machacek-cv.pdf"
+    weight = 35
+  [[menu.main]]
     name = "Music"
     url = "/music/"
     weight = 40
