@@ -2,6 +2,7 @@
 title: "Social housing reform"
 date: 2024-06-01
 weight: 25
+images: ["/images/share/social-housing.png"]
 summary: "A simulation model of housing need and the cost–benefit analysis behind the Czech Housing Support Act, passed in 2025."
 ---
 
