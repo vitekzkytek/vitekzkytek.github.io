@@ -13,7 +13,7 @@ Roughly one in five workers in the US and the EU needs a state licence to do the
 
 ### What we built
 
-An agentic pipeline: give it a profession and a country, and it searches the web in the local language, reads the legislation and returns structured data on which licences exist, what it takes to get one, and which activities only licence holders may do. A separate model turns the agent's report into data and may not add anything from its own knowledge, so every value traces back to a statute.
+An agentic pipeline: give it a profession and a country, and it searches the web in the local language, reads the legislation and returns structured data on which licences exist, what it takes to get one, and which activities only licence holders may do. A separate model turns the agent's report into data.
 
 {{< inline-svg "images/licensing/pipeline.svg" >}}
 
